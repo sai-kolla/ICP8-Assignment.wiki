@@ -21,7 +21,7 @@ Openweathermap API is used to get the current weather situation of a particular 
 This is used in our augmented Reality Travel and Tourism Project to get the current weather report and even the next 
 days forecast.
 
-Screenshots of the source code and the outputs of implementation through server ****http://127.0.0.1:8081/****
+Screenshots of the source code and the outputs of implementation through server ****127.0.0.1:8081***
 
 01 App.js Source Code
 
